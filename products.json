@@ -1,7 +1,7 @@
 [
   {
     "product_id": "P0001",
-    "product_name": "碎花洋裝 01款",
+    "product_name": "裙裝 01款",
     "category_id": "1",
     "brand_id": "1",
     "color": "白色",
@@ -11,11 +11,13 @@
     "listed_date": 1767225600000,
     "category": "裙裝/洋裝",
     "image_url": "product-001.jpg",
-    "name": "碎花洋裝 01款"
+    "name": "裙裝 01款",
+    "id": 1,
+    "image": "product-001.jpg"
   },
   {
     "product_id": "P0002",
-    "product_name": "蝴蝶結洋裝 02款",
+    "product_name": "裙裝 02款",
     "category_id": "2",
     "brand_id": "2",
     "color": "米色",
@@ -25,11 +27,13 @@
     "listed_date": 1767225600000,
     "category": "裙裝/洋裝",
     "image_url": "product-002.jpg",
-    "name": "蝴蝶結洋裝 02款"
+    "name": "裙裝 02款",
+    "id": 2,
+    "image": "product-002.jpg"
   },
   {
     "product_id": "P0003",
-    "product_name": "荷葉邊洋裝 03款",
+    "product_name": "裙裝 03款",
     "category_id": "3",
     "brand_id": "3",
     "color": "藍色",
@@ -39,11 +43,13 @@
     "listed_date": 1749945600000,
     "category": "裙裝/洋裝",
     "image_url": "product-003.jpg",
-    "name": "荷葉邊洋裝 03款"
+    "name": "裙裝 03款",
+    "id": 3,
+    "image": "product-003.jpg"
   },
   {
     "product_id": "P0004",
-    "product_name": "防風外套 04款",
+    "product_name": "裙裝 04款",
     "category_id": "4",
     "brand_id": "4",
     "color": "灰色",
@@ -51,12 +57,15 @@
     "price": 1270.0,
     "stock_qty": 28,
     "listed_date": 1767225600000,
-    "category": "外套",
-    "image_url": "product-004.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-004.jpg",
+    "id": 4,
+    "name": "裙裝 04款",
+    "image": "product-004.jpg"
   },
   {
     "product_id": "P0005",
-    "product_name": "碎花洋裝 05款",
+    "product_name": "裙裝 05款",
     "category_id": "5",
     "brand_id": "5",
     "color": "綠色",
@@ -65,11 +74,14 @@
     "stock_qty": 35,
     "listed_date": 1767225600000,
     "category": "裙裝/洋裝",
-    "image_url": "product-005.jpg"
+    "image_url": "product-005.jpg",
+    "id": 5,
+    "name": "裙裝 05款",
+    "image": "product-005.jpg"
   },
   {
     "product_id": "P0006",
-    "product_name": "運動上衣 06款",
+    "product_name": "裙裝 06款",
     "category_id": "6",
     "brand_id": "1",
     "color": "黑色",
@@ -77,12 +89,15 @@
     "price": 1710.0,
     "stock_qty": 4,
     "listed_date": 1749945600000,
-    "category": "上衣",
-    "image_url": "product-006.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-006.jpg",
+    "id": 6,
+    "name": "裙裝 06款",
+    "image": "product-006.jpg"
   },
   {
     "product_id": "P0007",
-    "product_name": "襯衫 07款",
+    "product_name": "裙裝 07款",
     "category_id": "1",
     "brand_id": "2",
     "color": "白色",
@@ -90,12 +105,15 @@
     "price": 1930.0,
     "stock_qty": 11,
     "listed_date": 1767225600000,
-    "category": "上衣",
-    "image_url": "product-007.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-007.jpg",
+    "id": 7,
+    "name": "裙裝 07款",
+    "image": "product-007.jpg"
   },
   {
     "product_id": "P0008",
-    "product_name": "休閒長褲 08款",
+    "product_name": "裙裝 08款",
     "category_id": "2",
     "brand_id": "3",
     "color": "米色",
@@ -103,12 +121,15 @@
     "price": 2150.0,
     "stock_qty": 18,
     "listed_date": 1767225600000,
-    "category": "褲子",
-    "image_url": "product-008.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-008.jpg",
+    "id": 8,
+    "name": "裙裝 08款",
+    "image": "product-008.jpg"
   },
   {
     "product_id": "P0009",
-    "product_name": "牛仔短裙 09款",
+    "product_name": "裙裝 09款",
     "category_id": "3",
     "brand_id": "4",
     "color": "藍色",
@@ -117,11 +138,14 @@
     "stock_qty": 25,
     "listed_date": 1749945600000,
     "category": "裙裝/洋裝",
-    "image_url": "product-009.jpg"
+    "image_url": "product-009.jpg",
+    "id": 9,
+    "name": "裙裝 09款",
+    "image": "product-009.jpg"
   },
   {
     "product_id": "P0010",
-    "product_name": "丹寧外套 10款",
+    "product_name": "裙裝 10款",
     "category_id": "4",
     "brand_id": "5",
     "color": "灰色",
@@ -129,12 +153,15 @@
     "price": 500.0,
     "stock_qty": 32,
     "listed_date": 1767225600000,
-    "category": "外套",
-    "image_url": "product-010.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-010.jpg",
+    "id": 10,
+    "name": "裙裝 10款",
+    "image": "product-010.jpg"
   },
   {
     "product_id": "P0011",
-    "product_name": "無袖洋裝 11款",
+    "product_name": "上衣 11款",
     "category_id": "5",
     "brand_id": "1",
     "color": "綠色",
@@ -142,12 +169,15 @@
     "price": 720.0,
     "stock_qty": 1,
     "listed_date": 1767225600000,
-    "category": "裙裝/洋裝",
-    "image_url": "product-011.jpg"
+    "category": "上衣",
+    "image_url": "product-011.jpg",
+    "id": 11,
+    "name": "上衣 11款",
+    "image": "product-011.jpg"
   },
   {
     "product_id": "P0012",
-    "product_name": "瑜伽褲 12款",
+    "product_name": "上衣 12款",
     "category_id": "6",
     "brand_id": "2",
     "color": "黑色",
@@ -155,12 +185,15 @@
     "price": 940.0,
     "stock_qty": 8,
     "listed_date": 1749945600000,
-    "category": "褲子",
-    "image_url": "product-012.jpg"
+    "category": "上衣",
+    "image_url": "product-012.jpg",
+    "id": 12,
+    "name": "上衣 12款",
+    "image": "product-012.jpg"
   },
   {
     "product_id": "P0013",
-    "product_name": "針織上衣 13款",
+    "product_name": "上衣 13款",
     "category_id": "1",
     "brand_id": "3",
     "color": "白色",
@@ -169,11 +202,14 @@
     "stock_qty": 15,
     "listed_date": 1767225600000,
     "category": "上衣",
-    "image_url": "product-013.jpg"
+    "image_url": "product-013.jpg",
+    "id": 13,
+    "name": "上衣 13款",
+    "image": "product-013.jpg"
   },
   {
     "product_id": "P0014",
-    "product_name": "西裝褲 14款",
+    "product_name": "上衣 14款",
     "category_id": "2",
     "brand_id": "4",
     "color": "米色",
@@ -181,12 +217,15 @@
     "price": 1380.0,
     "stock_qty": 22,
     "listed_date": 1767225600000,
-    "category": "褲子",
-    "image_url": "product-014.jpg"
+    "category": "上衣",
+    "image_url": "product-014.jpg",
+    "id": 14,
+    "name": "上衣 14款",
+    "image": "product-014.jpg"
   },
   {
     "product_id": "P0015",
-    "product_name": "長裙 15款",
+    "product_name": "上衣 15款",
     "category_id": "3",
     "brand_id": "5",
     "color": "藍色",
@@ -194,12 +233,15 @@
     "price": 1600.0,
     "stock_qty": 29,
     "listed_date": 1749945600000,
-    "category": "裙裝/洋裝",
-    "image_url": "product-015.jpg"
+    "category": "上衣",
+    "image_url": "product-015.jpg",
+    "id": 15,
+    "name": "上衣 15款",
+    "image": "product-015.jpg"
   },
   {
     "product_id": "P0016",
-    "product_name": "連帽外套 16款",
+    "product_name": "襯衫 16款",
     "category_id": "4",
     "brand_id": "1",
     "color": "灰色",
@@ -207,12 +249,15 @@
     "price": 1820.0,
     "stock_qty": 36,
     "listed_date": 1767225600000,
-    "category": "外套",
-    "image_url": "product-016.jpg"
+    "category": "上衣",
+    "image_url": "product-016.jpg",
+    "id": 16,
+    "name": "襯衫 16款",
+    "image": "product-016.jpg"
   },
   {
     "product_id": "P0017",
-    "product_name": "長袖洋裝 17款",
+    "product_name": "襯衫 17款",
     "category_id": "5",
     "brand_id": "2",
     "color": "綠色",
@@ -220,12 +265,15 @@
     "price": 2040.0,
     "stock_qty": 5,
     "listed_date": 1767225600000,
-    "category": "裙裝/洋裝",
-    "image_url": "product-017.jpg"
+    "category": "上衣",
+    "image_url": "product-017.jpg",
+    "id": 17,
+    "name": "襯衫 17款",
+    "image": "product-017.jpg"
   },
   {
     "product_id": "P0018",
-    "product_name": "訓練短褲 18款",
+    "product_name": "襯衫 18款",
     "category_id": "6",
     "brand_id": "3",
     "color": "黑色",
@@ -233,12 +281,15 @@
     "price": 2260.0,
     "stock_qty": 12,
     "listed_date": 1749945600000,
-    "category": "褲子",
-    "image_url": "product-018.jpg"
+    "category": "上衣",
+    "image_url": "product-018.jpg",
+    "id": 18,
+    "name": "襯衫 18款",
+    "image": "product-018.jpg"
   },
   {
     "product_id": "P0019",
-    "product_name": "短袖上衣 19款",
+    "product_name": "襯衫 19款",
     "category_id": "1",
     "brand_id": "4",
     "color": "白色",
@@ -247,11 +298,14 @@
     "stock_qty": 19,
     "listed_date": 1767225600000,
     "category": "上衣",
-    "image_url": "product-019.jpg"
+    "image_url": "product-019.jpg",
+    "id": 19,
+    "name": "襯衫 19款",
+    "image": "product-019.jpg"
   },
   {
     "product_id": "P0020",
-    "product_name": "寬褲 20款",
+    "product_name": "襯衫 20款",
     "category_id": "2",
     "brand_id": "5",
     "color": "米色",
@@ -259,12 +313,15 @@
     "price": 610.0,
     "stock_qty": 26,
     "listed_date": 1767225600000,
-    "category": "褲子",
-    "image_url": "product-020.jpg"
+    "category": "上衣",
+    "image_url": "product-020.jpg",
+    "id": 20,
+    "name": "襯衫 20款",
+    "image": "product-020.jpg"
   },
   {
     "product_id": "P0021",
-    "product_name": "A字裙 21款",
+    "product_name": "針織衫 21款",
     "category_id": "3",
     "brand_id": "1",
     "color": "藍色",
@@ -272,12 +329,15 @@
     "price": 830.0,
     "stock_qty": 33,
     "listed_date": 1749945600000,
-    "category": "裙裝/洋裝",
-    "image_url": "product-021.jpg"
+    "category": "上衣",
+    "image_url": "product-021.jpg",
+    "id": 21,
+    "name": "針織衫 21款",
+    "image": "product-021.jpg"
   },
   {
     "product_id": "P0022",
-    "product_name": "西裝外套 22款",
+    "product_name": "針織衫 22款",
     "category_id": "4",
     "brand_id": "2",
     "color": "灰色",
@@ -285,12 +345,15 @@
     "price": 1050.0,
     "stock_qty": 2,
     "listed_date": 1767225600000,
-    "category": "外套",
-    "image_url": "product-022.jpg"
+    "category": "上衣",
+    "image_url": "product-022.jpg",
+    "id": 22,
+    "name": "針織衫 22款",
+    "image": "product-022.jpg"
   },
   {
     "product_id": "P0023",
-    "product_name": "襯衫洋裝 23款",
+    "product_name": "針織衫 23款",
     "category_id": "5",
     "brand_id": "3",
     "color": "綠色",
@@ -299,11 +362,14 @@
     "stock_qty": 9,
     "listed_date": 1767225600000,
     "category": "上衣",
-    "image_url": "product-023.jpg"
+    "image_url": "product-023.jpg",
+    "id": 23,
+    "name": "針織衫 23款",
+    "image": "product-023.jpg"
   },
   {
     "product_id": "P0024",
-    "product_name": "運動外套 24款",
+    "product_name": "針織衫 24款",
     "category_id": "6",
     "brand_id": "4",
     "color": "黑色",
@@ -311,12 +377,15 @@
     "price": 1490.0,
     "stock_qty": 16,
     "listed_date": 1749945600000,
-    "category": "外套",
-    "image_url": "product-024.jpg"
+    "category": "上衣",
+    "image_url": "product-024.jpg",
+    "id": 24,
+    "name": "針織衫 24款",
+    "image": "product-024.jpg"
   },
   {
     "product_id": "P0025",
-    "product_name": "條紋上衣 25款",
+    "product_name": "針織衫 25款",
     "category_id": "1",
     "brand_id": "5",
     "color": "白色",
@@ -325,11 +394,14 @@
     "stock_qty": 23,
     "listed_date": 1767225600000,
     "category": "上衣",
-    "image_url": "product-025.jpg"
+    "image_url": "product-025.jpg",
+    "id": 25,
+    "name": "針織衫 25款",
+    "image": "product-025.jpg"
   },
   {
     "product_id": "P0026",
-    "product_name": "棉質短褲 26款",
+    "product_name": "針織衫 26款",
     "category_id": "2",
     "brand_id": "1",
     "color": "米色",
@@ -337,12 +409,15 @@
     "price": 1930.0,
     "stock_qty": 30,
     "listed_date": 1767225600000,
-    "category": "褲子",
-    "image_url": "product-026.jpg"
+    "category": "上衣",
+    "image_url": "product-026.jpg",
+    "id": 26,
+    "name": "針織衫 26款",
+    "image": "product-026.jpg"
   },
   {
     "product_id": "P0027",
-    "product_name": "針織裙 27款",
+    "product_name": "針織衫 27款",
     "category_id": "3",
     "brand_id": "2",
     "color": "藍色",
@@ -350,12 +425,15 @@
     "price": 2150.0,
     "stock_qty": 37,
     "listed_date": 1749945600000,
-    "category": "裙裝/洋裝",
-    "image_url": "product-027.jpg"
+    "category": "上衣",
+    "image_url": "product-027.jpg",
+    "id": 27,
+    "name": "針織衫 27款",
+    "image": "product-027.jpg"
   },
   {
     "product_id": "P0028",
-    "product_name": "羊毛外套 28款",
+    "product_name": "針織衫 28款",
     "category_id": "4",
     "brand_id": "3",
     "color": "灰色",
@@ -363,12 +441,15 @@
     "price": 2370.0,
     "stock_qty": 6,
     "listed_date": 1767225600000,
-    "category": "外套",
-    "image_url": "product-028.jpg"
+    "category": "上衣",
+    "image_url": "product-028.jpg",
+    "id": 28,
+    "name": "針織衫 28款",
+    "image": "product-028.jpg"
   },
   {
     "product_id": "P0029",
-    "product_name": "針織洋裝 29款",
+    "product_name": "針織衫 29款",
     "category_id": "5",
     "brand_id": "4",
     "color": "綠色",
@@ -376,12 +457,15 @@
     "price": 500.0,
     "stock_qty": 13,
     "listed_date": 1767225600000,
-    "category": "裙裝/洋裝",
-    "image_url": "product-029.jpg"
+    "category": "上衣",
+    "image_url": "product-029.jpg",
+    "id": 29,
+    "name": "針織衫 29款",
+    "image": "product-029.jpg"
   },
   {
     "product_id": "P0030",
-    "product_name": "慢跑長褲 30款",
+    "product_name": "針織衫 30款",
     "category_id": "6",
     "brand_id": "5",
     "color": "黑色",
@@ -389,12 +473,15 @@
     "price": 720.0,
     "stock_qty": 20,
     "listed_date": 1749945600000,
-    "category": "褲子",
-    "image_url": "product-030.jpg"
+    "category": "上衣",
+    "image_url": "product-030.jpg",
+    "id": 30,
+    "name": "針織衫 30款",
+    "image": "product-030.jpg"
   },
   {
     "product_id": "P0031",
-    "product_name": "純棉T恤 31款",
+    "product_name": "短裙 31款",
     "category_id": "1",
     "brand_id": "1",
     "color": "白色",
@@ -402,12 +489,15 @@
     "price": 940.0,
     "stock_qty": 27,
     "listed_date": 1767225600000,
-    "category": "上衣",
-    "image_url": "product-031.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-031.jpg",
+    "id": 31,
+    "name": "短裙 31款",
+    "image": "product-031.jpg"
   },
   {
     "product_id": "P0032",
-    "product_name": "直筒牛仔褲 32款",
+    "product_name": "短裙 32款",
     "category_id": "2",
     "brand_id": "2",
     "color": "米色",
@@ -415,12 +505,15 @@
     "price": 1160.0,
     "stock_qty": 34,
     "listed_date": 1767225600000,
-    "category": "褲子",
-    "image_url": "product-032.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-032.jpg",
+    "id": 32,
+    "name": "短裙 32款",
+    "image": "product-032.jpg"
   },
   {
     "product_id": "P0033",
-    "product_name": "百褶裙 33款",
+    "product_name": "短裙 33款",
     "category_id": "3",
     "brand_id": "3",
     "color": "藍色",
@@ -429,11 +522,14 @@
     "stock_qty": 3,
     "listed_date": 1749945600000,
     "category": "裙裝/洋裝",
-    "image_url": "product-033.jpg"
+    "image_url": "product-033.jpg",
+    "id": 33,
+    "name": "短裙 33款",
+    "image": "product-033.jpg"
   },
   {
     "product_id": "P0034",
-    "product_name": "防風外套 34款",
+    "product_name": "短裙 34款",
     "category_id": "4",
     "brand_id": "4",
     "color": "灰色",
@@ -441,12 +537,15 @@
     "price": 1600.0,
     "stock_qty": 10,
     "listed_date": 1767225600000,
-    "category": "外套",
-    "image_url": "product-034.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-034.jpg",
+    "id": 34,
+    "name": "短裙 34款",
+    "image": "product-034.jpg"
   },
   {
     "product_id": "P0035",
-    "product_name": "碎花洋裝 35款",
+    "product_name": "短裙 35款",
     "category_id": "5",
     "brand_id": "5",
     "color": "綠色",
@@ -455,11 +554,14 @@
     "stock_qty": 17,
     "listed_date": 1767225600000,
     "category": "裙裝/洋裝",
-    "image_url": "product-035.jpg"
+    "image_url": "product-035.jpg",
+    "id": 35,
+    "name": "短裙 35款",
+    "image": "product-035.jpg"
   },
   {
     "product_id": "P0036",
-    "product_name": "運動上衣 36款",
+    "product_name": "短裙 36款",
     "category_id": "6",
     "brand_id": "1",
     "color": "黑色",
@@ -467,12 +569,15 @@
     "price": 2040.0,
     "stock_qty": 24,
     "listed_date": 1749945600000,
-    "category": "上衣",
-    "image_url": "product-036.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-036.jpg",
+    "id": 36,
+    "name": "短裙 36款",
+    "image": "product-036.jpg"
   },
   {
     "product_id": "P0037",
-    "product_name": "襯衫 37款",
+    "product_name": "短裙 37款",
     "category_id": "1",
     "brand_id": "2",
     "color": "白色",
@@ -480,12 +585,15 @@
     "price": 2260.0,
     "stock_qty": 31,
     "listed_date": 1767225600000,
-    "category": "上衣",
-    "image_url": "product-037.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-037.jpg",
+    "id": 37,
+    "name": "短裙 37款",
+    "image": "product-037.jpg"
   },
   {
     "product_id": "P0038",
-    "product_name": "休閒長褲 38款",
+    "product_name": "短裙 38款",
     "category_id": "2",
     "brand_id": "3",
     "color": "米色",
@@ -493,12 +601,15 @@
     "price": 390.0,
     "stock_qty": 0,
     "listed_date": 1767225600000,
-    "category": "褲子",
-    "image_url": "product-038.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-038.jpg",
+    "id": 38,
+    "name": "短裙 38款",
+    "image": "product-038.jpg"
   },
   {
     "product_id": "P0039",
-    "product_name": "牛仔短裙 39款",
+    "product_name": "長裙 39款",
     "category_id": "3",
     "brand_id": "4",
     "color": "藍色",
@@ -507,11 +618,14 @@
     "stock_qty": 7,
     "listed_date": 1749945600000,
     "category": "裙裝/洋裝",
-    "image_url": "product-039.jpg"
+    "image_url": "product-039.jpg",
+    "id": 39,
+    "name": "長裙 39款",
+    "image": "product-039.jpg"
   },
   {
     "product_id": "P0040",
-    "product_name": "丹寧外套 40款",
+    "product_name": "長裙 40款",
     "category_id": "4",
     "brand_id": "5",
     "color": "灰色",
@@ -519,12 +633,15 @@
     "price": 830.0,
     "stock_qty": 14,
     "listed_date": 1767225600000,
-    "category": "外套",
-    "image_url": "product-040.jpg"
+    "category": "裙裝/洋裝",
+    "image_url": "product-040.jpg",
+    "id": 40,
+    "name": "長裙 40款",
+    "image": "product-040.jpg"
   },
   {
     "product_id": "P0041",
-    "product_name": "無袖洋裝 41款",
+    "product_name": "褲子 41款",
     "category_id": "5",
     "brand_id": "1",
     "color": "綠色",
@@ -532,12 +649,15 @@
     "price": 1050.0,
     "stock_qty": 21,
     "listed_date": 1767225600000,
-    "category": "裙裝/洋裝",
-    "image_url": "product-041.jpg"
+    "category": "褲子",
+    "image_url": "product-041.jpg",
+    "id": 41,
+    "name": "褲子 41款",
+    "image": "product-041.jpg"
   },
   {
     "product_id": "P0042",
-    "product_name": "瑜伽褲 42款",
+    "product_name": "褲子 42款",
     "category_id": "6",
     "brand_id": "2",
     "color": "黑色",
@@ -546,11 +666,14 @@
     "stock_qty": 28,
     "listed_date": 1749945600000,
     "category": "褲子",
-    "image_url": "product-042.jpg"
+    "image_url": "product-042.jpg",
+    "id": 42,
+    "name": "褲子 42款",
+    "image": "product-042.jpg"
   },
   {
     "product_id": "P0043",
-    "product_name": "針織上衣 43款",
+    "product_name": "褲子 43款",
     "category_id": "1",
     "brand_id": "3",
     "color": "白色",
@@ -558,12 +681,15 @@
     "price": 1490.0,
     "stock_qty": 35,
     "listed_date": 1767225600000,
-    "category": "上衣",
-    "image_url": "product-043.jpg"
+    "category": "褲子",
+    "image_url": "product-043.jpg",
+    "id": 43,
+    "name": "褲子 43款",
+    "image": "product-043.jpg"
   },
   {
     "product_id": "P0044",
-    "product_name": "西裝褲 44款",
+    "product_name": "褲子 44款",
     "category_id": "2",
     "brand_id": "4",
     "color": "米色",
@@ -572,11 +698,14 @@
     "stock_qty": 4,
     "listed_date": 1767225600000,
     "category": "褲子",
-    "image_url": "product-044.jpg"
+    "image_url": "product-044.jpg",
+    "id": 44,
+    "name": "褲子 44款",
+    "image": "product-044.jpg"
   },
   {
     "product_id": "P0045",
-    "product_name": "長裙 45款",
+    "product_name": "褲子 45款",
     "category_id": "3",
     "brand_id": "5",
     "color": "藍色",
@@ -584,12 +713,15 @@
     "price": 1930.0,
     "stock_qty": 11,
     "listed_date": 1749945600000,
-    "category": "裙裝/洋裝",
-    "image_url": "product-045.jpg"
+    "category": "褲子",
+    "image_url": "product-045.jpg",
+    "id": 45,
+    "name": "褲子 45款",
+    "image": "product-045.jpg"
   },
   {
     "product_id": "P0046",
-    "product_name": "連帽外套 46款",
+    "product_name": "褲子 46款",
     "category_id": "4",
     "brand_id": "1",
     "color": "灰色",
@@ -597,12 +729,15 @@
     "price": 2150.0,
     "stock_qty": 18,
     "listed_date": 1767225600000,
-    "category": "外套",
-    "image_url": "product-046.jpg"
+    "category": "褲子",
+    "image_url": "product-046.jpg",
+    "id": 46,
+    "name": "褲子 46款",
+    "image": "product-046.jpg"
   },
   {
     "product_id": "P0047",
-    "product_name": "長袖洋裝 47款",
+    "product_name": "褲子 47款",
     "category_id": "5",
     "brand_id": "2",
     "color": "綠色",
@@ -610,12 +745,15 @@
     "price": 2370.0,
     "stock_qty": 25,
     "listed_date": 1767225600000,
-    "category": "裙裝/洋裝",
-    "image_url": "product-047.jpg"
+    "category": "褲子",
+    "image_url": "product-047.jpg",
+    "id": 47,
+    "name": "褲子 47款",
+    "image": "product-047.jpg"
   },
   {
     "product_id": "P0048",
-    "product_name": "訓練短褲 48款",
+    "product_name": "褲子 48款",
     "category_id": "6",
     "brand_id": "3",
     "color": "黑色",
@@ -624,11 +762,14 @@
     "stock_qty": 32,
     "listed_date": 1749945600000,
     "category": "褲子",
-    "image_url": "product-048.jpg"
+    "image_url": "product-048.jpg",
+    "id": 48,
+    "name": "褲子 48款",
+    "image": "product-048.jpg"
   },
   {
     "product_id": "P0049",
-    "product_name": "短袖上衣 49款",
+    "product_name": "長風衣 49款",
     "category_id": "1",
     "brand_id": "4",
     "color": "白色",
@@ -636,12 +777,15 @@
     "price": 720.0,
     "stock_qty": 1,
     "listed_date": 1767225600000,
-    "category": "上衣",
-    "image_url": "product-049.jpg"
+    "category": "外套",
+    "image_url": "product-049.jpg",
+    "id": 49,
+    "name": "長風衣 49款",
+    "image": "product-049.jpg"
   },
   {
     "product_id": "P0050",
-    "product_name": "寬褲 50款",
+    "product_name": "長風衣 50款",
     "category_id": "2",
     "brand_id": "5",
     "color": "米色",
@@ -649,12 +793,15 @@
     "price": 940.0,
     "stock_qty": 8,
     "listed_date": 1767225600000,
-    "category": "褲子",
-    "image_url": "product-050.jpg"
+    "category": "外套",
+    "image_url": "product-050.jpg",
+    "id": 50,
+    "name": "長風衣 50款",
+    "image": "product-050.jpg"
   },
   {
     "product_id": "P0051",
-    "product_name": "A字裙 51款",
+    "product_name": "外套 51款",
     "category_id": "3",
     "brand_id": "1",
     "color": "藍色",
@@ -662,12 +809,15 @@
     "price": 1160.0,
     "stock_qty": 15,
     "listed_date": 1749945600000,
-    "category": "裙裝/洋裝",
-    "image_url": "product-051.jpg"
+    "category": "外套",
+    "image_url": "product-051.jpg",
+    "id": 51,
+    "name": "外套 51款",
+    "image": "product-051.jpg"
   },
   {
     "product_id": "P0052",
-    "product_name": "西裝外套 52款",
+    "product_name": "外套 52款",
     "category_id": "4",
     "brand_id": "2",
     "color": "灰色",
@@ -676,11 +826,14 @@
     "stock_qty": 22,
     "listed_date": 1767225600000,
     "category": "外套",
-    "image_url": "product-052.jpg"
+    "image_url": "product-052.jpg",
+    "id": 52,
+    "name": "外套 52款",
+    "image": "product-052.jpg"
   },
   {
     "product_id": "P0053",
-    "product_name": "襯衫洋裝 53款",
+    "product_name": "外套 53款",
     "category_id": "5",
     "brand_id": "3",
     "color": "綠色",
@@ -688,12 +841,15 @@
     "price": 1600.0,
     "stock_qty": 29,
     "listed_date": 1767225600000,
-    "category": "上衣",
-    "image_url": "product-053.jpg"
+    "category": "外套",
+    "image_url": "product-053.jpg",
+    "id": 53,
+    "name": "外套 53款",
+    "image": "product-053.jpg"
   },
   {
     "product_id": "P0054",
-    "product_name": "運動外套 54款",
+    "product_name": "帽T 54款",
     "category_id": "6",
     "brand_id": "4",
     "color": "黑色",
@@ -701,12 +857,15 @@
     "price": 1820.0,
     "stock_qty": 36,
     "listed_date": 1749945600000,
-    "category": "外套",
-    "image_url": "product-054.jpg"
+    "category": "上衣",
+    "image_url": "product-054.jpg",
+    "id": 54,
+    "name": "帽T 54款",
+    "image": "product-054.jpg"
   },
   {
     "product_id": "P0055",
-    "product_name": "白色連帽衛衣 55款",
+    "product_name": "帽T 55款",
     "category_id": "1",
     "brand_id": "5",
     "color": "白色",
@@ -715,11 +874,14 @@
     "stock_qty": 5,
     "listed_date": 1767225600000,
     "category": "上衣",
-    "image_url": "product-055.jpg"
+    "image_url": "product-055.jpg",
+    "id": 55,
+    "name": "帽T 55款",
+    "image": "product-055.jpg"
   },
   {
     "product_id": "P0056",
-    "product_name": "黑色連帽衛衣 56款",
+    "product_name": "帽T 56款",
     "category_id": "2",
     "brand_id": "1",
     "color": "米色",
@@ -728,11 +890,14 @@
     "stock_qty": 12,
     "listed_date": 1767225600000,
     "category": "上衣",
-    "image_url": "product-056.jpg"
+    "image_url": "product-056.jpg",
+    "id": 56,
+    "name": "帽T 56款",
+    "image": "product-056.jpg"
   },
   {
     "product_id": "P0057",
-    "product_name": "卡其西裝外套 57款",
+    "product_name": "西裝外套 57款",
     "category_id": "3",
     "brand_id": "2",
     "color": "藍色",
@@ -741,11 +906,14 @@
     "stock_qty": 19,
     "listed_date": 1749945600000,
     "category": "外套",
-    "image_url": "product-057.jpg"
+    "image_url": "product-057.jpg",
+    "id": 57,
+    "name": "西裝外套 57款",
+    "image": "product-057.jpg"
   },
   {
     "product_id": "P0058",
-    "product_name": "羊毛外套 58款",
+    "product_name": "西裝外套 58款",
     "category_id": "4",
     "brand_id": "3",
     "color": "灰色",
@@ -754,11 +922,14 @@
     "stock_qty": 26,
     "listed_date": 1767225600000,
     "category": "外套",
-    "image_url": "product-058.jpg"
+    "image_url": "product-058.jpg",
+    "id": 58,
+    "name": "西裝外套 58款",
+    "image": "product-058.jpg"
   },
   {
     "product_id": "P0059",
-    "product_name": "針織洋裝 59款",
+    "product_name": "西裝外套 59款",
     "category_id": "5",
     "brand_id": "4",
     "color": "綠色",
@@ -766,12 +937,15 @@
     "price": 830.0,
     "stock_qty": 33,
     "listed_date": 1767225600000,
-    "category": "裙裝/洋裝",
-    "image_url": "product-059.jpg"
+    "category": "外套",
+    "image_url": "product-059.jpg",
+    "id": 59,
+    "name": "西裝外套 59款",
+    "image": "product-059.jpg"
   },
   {
     "product_id": "P0060",
-    "product_name": "慢跑長褲 60款",
+    "product_name": "西裝外套 60款",
     "category_id": "6",
     "brand_id": "5",
     "color": "黑色",
@@ -779,7 +953,10 @@
     "price": 1050.0,
     "stock_qty": 2,
     "listed_date": 1749945600000,
-    "category": "褲子",
-    "image_url": "product-060.jpg"
+    "category": "外套",
+    "image_url": "product-060.jpg",
+    "id": 60,
+    "name": "西裝外套 60款",
+    "image": "product-060.jpg"
   }
 ]
