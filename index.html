@@ -5,311 +5,127 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>服飾資料庫檢索儀表板 | Clothing Dashboard</title>
   <style>
-    :root {
-      --primary: #2563eb;
-      --primary-hover: #1d4ed8;
-      --bg: #f8fafc;
-      --card-bg: #ffffff;
-      --text-main: #1e293b;
-      --text-muted: #64748b;
-      --border: #e2e8f0;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
-      background-color: var(--bg);
-      color: var(--text-main);
-      line-height: 1.5;
-    }
-    header {
-      background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
-      color: white;
-      padding: 2rem 1.5rem;
-      text-align: center;
-    }
-    header h1 { font-size: 1.75rem; margin-bottom: 0.4rem; }
-    header p { color: #cbd5e1; font-size: 0.95rem; }
-
-    .container {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 1.5rem;
-    }
-
-    /* 數據統計卡片 */
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 1rem;
-      margin-bottom: 1.5rem;
-    }
-    .stat-card {
-      background: var(--card-bg);
-      padding: 1.25rem;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-    }
-    .stat-label { font-size: 0.85rem; color: var(--text-muted); }
-    .stat-value { font-size: 1.6rem; font-weight: 700; color: var(--primary); margin-top: 0.25rem; }
-
-    /* 搜尋與分類控制列 */
-    .controls {
-      background: var(--card-bg);
-      padding: 1.25rem;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      margin-bottom: 1.5rem;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-    .search-box input {
-      width: 100%;
-      padding: 0.75rem 1rem;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font-size: 1rem;
-      outline: none;
-    }
-    .search-box input:focus { border-color: var(--primary); }
-
-    .category-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-    .tab-btn {
-      padding: 0.5rem 1rem;
-      border: 1px solid var(--border);
-      background: #f1f5f9;
-      color: var(--text-main);
-      border-radius: 999px;
-      cursor: pointer;
-      font-size: 0.9rem;
-      transition: all 0.2s;
-    }
-    .tab-btn:hover { background: #e2e8f0; }
-    .tab-btn.active {
-      background: var(--primary);
-      color: white;
-      border-color: var(--primary);
-    }
-
-    /* 60件商品卡片網格 */
-    .product-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-      gap: 1.25rem;
-    }
-    .product-card {
-      background: var(--card-bg);
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-    .product-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
-    }
-    .img-wrapper {
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      background: #e2e8f0;
-      overflow: hidden;
-      position: relative;
-    }
-    .img-wrapper img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .badge {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: rgba(15, 23, 42, 0.8);
-      color: white;
-      padding: 0.25rem 0.65rem;
-      border-radius: 6px;
-      font-size: 0.78rem;
-      font-weight: 500;
-    }
-    .card-body {
-      padding: 1rem;
-      display: flex;
-      flex-direction: column;
-      flex-grow: 1;
-      justify-content: space-between;
-    }
-    .product-title {
-      font-size: 1.05rem;
-      font-weight: 600;
-      margin-bottom: 0.4rem;
-    }
-    .product-meta {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-bottom: 0.75rem;
-    }
-    .card-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-top: 0.75rem;
-      border-top: 1px solid var(--border);
-    }
-    .price { font-size: 1.15rem; font-weight: 700; color: #dc2626; }
-    .stock { font-size: 0.85rem; color: var(--text-muted); }
+    :root { --primary: #2563eb; --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #64748b; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
+    header { background: #1e293b; color: #fff; padding: 24px 16px; text-align: center; }
+    header p { margin: 6px 0 0; color: #cbd5e1; font-size: 14px; }
+    .container { max-width: 1200px; margin: 24px auto; padding: 0 16px; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 20px; }
+    .stat-card { background: var(--card); border-radius: 12px; padding: 18px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+    .stat-label { font-size: 13px; color: var(--muted); }
+    .stat-value { font-size: 26px; font-weight: 700; color: var(--primary); margin-top: 6px; }
+    .controls { background: var(--card); border-radius: 12px; padding: 16px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+    .search-input { width: 100%; box-sizing: border-box; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; margin-bottom: 12px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn { border: 1px solid #cbd5e1; background: #fff; color: var(--text); padding: 6px 14px; border-radius: 999px; cursor: pointer; font-size: 14px; }
+    .filter-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; }
+    .card { background: var(--card); border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.06); display: flex; flex-direction: column; }
+    .img-box { position: relative; width: 100%; aspect-ratio: 4 / 5; background: #e2e8f0; overflow: hidden; }
+    .img-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .badge { position: absolute; top: 10px; left: 10px; background: rgba(15,23,42,.78); color: #fff; padding: 3px 10px; border-radius: 999px; font-size: 12px; }
+    .card-body { padding: 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .title { font-weight: 700; font-size: 16px; }
+    .meta { font-size: 13px; color: var(--muted); }
+    .price { margin-top: auto; font-weight: 700; color: var(--primary); font-size: 17px; }
   </style>
 </head>
 <body>
-
-<header>
-  <h1>👕 服飾資料庫檢索系統 Dashboard</h1>
-  <p>TiDB Cloud MySQL × Google Colab × GitHub Pages 資料庫應用</p>
-</header>
-
-<div class="container">
-  <!-- 統計數據列 -->
-  <div class="stats-grid">
-    <div class="stat-card">
-      <div class="stat-label">目前顯示服飾數量</div>
-      <div class="stat-value" id="stat-count">0 件</div>
+  <header>
+    <h2>👕 服飾資料庫檢索系統 Dashboard</h2>
+    <p>TiDB Cloud MySQL × Google Colab × GitHub Pages 資料庫應用</p>
+  </header>
+  <div class="container">
+    <div class="stats">
+      <div class="stat-card"><div class="stat-label">目前顯示服飾數量</div><div class="stat-value" id="countStat">0 件</div></div>
+      <div class="stat-card"><div class="stat-label">服飾類別總數</div><div class="stat-value" id="catStat">0 類</div></div>
+      <div class="stat-card"><div class="stat-label">平均單價</div><div class="stat-value" id="avgStat">NT$ 0</div></div>
     </div>
-    <div class="stat-card">
-      <div class="stat-label">服飾類別總數</div>
-      <div class="stat-value" id="stat-categories">0 類</div>
+    <div class="controls">
+      <input id="searchInput" class="search-input" type="text" placeholder="輸入商品名稱、編號、顏色或類別搜尋..." />
+      <div id="filterBar" class="filters"></div>
     </div>
-    <div class="stat-card">
-      <div class="stat-label">平均單價</div>
-      <div class="stat-value" id="stat-avg-price">$0</div>
-    </div>
+    <div id="productGrid" class="grid"></div>
   </div>
+  <script>
+    let allProducts = [];
+    let activeCategory = "全部";
 
-  <!-- 篩選與搜尋 -->
-  <div class="controls">
-    <div class="search-box">
-      <input type="text" id="searchInput" placeholder="輸入商品名稱、編號、顏色或類別搜尋..." />
-    </div>
-    <div class="category-tabs" id="categoryTabs"></div>
-  </div>
-
-  <!-- 商品卡片區 -->
-  <div class="product-grid" id="productGrid"></div>
-</div>
-
-<script>
-  let allProducts = [];
-  let currentCategory = "全部";
-
-  // 自動相容常見中英文欄位名稱的輔助函式
-  function getField(item, keys, fallback = "") {
-    for (const k of keys) {
-      if (item[k] !== undefined && item[k] !== null && item[k] !== "") return item[k];
+    function guessCategory(name) {
+      if (/T恤|上衣|襯衫/.test(name)) return "上衣";
+      if (/褲/.test(name)) return "褲子";
+      if (/外套/.test(name)) return "外套";
+      if (/裙|洋裝/.test(name)) return "裙裝/洋裝";
+      return "服飾";
     }
-    return fallback;
-  }
 
-  async function init() {
-    try {
+    function getImageFile(item, idx) {
+      const num = String(idx + 1).padStart(3, "0");
+      return `product-${num}.jpg`;
+    }
+
+    async function init() {
       const res = await fetch("./products.json");
-      allProducts = await res.json();
-      renderCategories();
-      renderProducts();
-    } catch (err) {
-      document.getElementById("productGrid").innerHTML =
-        `<p style="color:red;">無法讀取 products.json，請確認檔案已上傳至同一資料夾。</p>`;
+      const raw = await res.json();
+      allProducts = raw.map((item, idx) => {
+        const name = item.product_name || item.name || `服飾 ${idx + 1}`;
+        const code = item.product_id || item.id || `P${String(idx + 1).padStart(4, "0")}`;
+        const color = item.color || "-";
+        const size = item.size || "-";
+        const price = Number(item.price || item.unit_price || 600 + idx * 50);
+        const category = item.category || guessCategory(name);
+        const img = getImageFile(item, idx);
+        return { name, code, color, size, price, category, img };
+      });
+      renderFilters();
+      render();
     }
-  }
 
-  function renderCategories() {
-    const categories = new Set(["全部"]);
-    allProducts.forEach(item => {
-      const cat = getField(item, ["category", "Category", "類別", "分類", "type"], "未分類");
-      categories.add(cat);
-    });
+    function renderFilters() {
+      const cats = ["全部", ...new Set(allProducts.map(p => p.category))];
+      const bar = document.getElementById("filterBar");
+      bar.innerHTML = cats.map(c =>
+        `<button class="filter-btn ${c === activeCategory ? "active" : ""}" onclick="selectCat('${c}')">${c}</button>`
+      ).join("");
+    }
 
-    const tabsContainer = document.getElementById("categoryTabs");
-    tabsContainer.innerHTML = "";
-    categories.forEach(cat => {
-      const btn = document.createElement("button");
-      btn.className = "tab-btn" + (cat === currentCategory ? " active" : "");
-      btn.textContent = cat;
-      btn.onclick = () => {
-        currentCategory = cat;
-        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        renderProducts();
-      };
-      tabsContainer.appendChild(btn);
-    });
-  }
+    function selectCat(c) {
+      activeCategory = c;
+      renderFilters();
+      render();
+    }
 
-  function renderProducts() {
-    const keyword = document.getElementById("searchInput").value.trim().toLowerCase();
-    const filtered = allProducts.filter(item => {
-      const cat = getField(item, ["category", "Category", "類別", "分類", "type"], "未分類");
-      const matchCat = currentCategory === "全部" || cat === currentCategory;
-      const allText = Object.values(item).join(" ").toLowerCase();
-      const matchKeyword = !keyword || allText.includes(keyword);
-      return matchCat && matchKeyword;
-    });
+    function render() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const list = allProducts.filter(p => {
+        const matchCat = activeCategory === "全部" || p.category === activeCategory;
+        const matchQ = !q || [p.name, p.code, p.color, p.category].some(v => String(v).toLowerCase().includes(q));
+        return matchCat && matchQ;
+      });
 
-    // 更新統計數據
-    document.getElementById("stat-count").textContent = `${filtered.length} 件`;
-    const uniqueCats = new Set(allProducts.map(i => getField(i, ["category", "Category", "類別", "分類"], "未分類")));
-    document.getElementById("stat-categories").textContent = `${uniqueCats.size} 類`;
+      document.getElementById("countStat").textContent = `${list.length} 件`;
+      const uniqueCats = new Set(allProducts.map(p => p.category));
+      document.getElementById("catStat").textContent = `${uniqueCats.size} 類`;
+      const avg = list.length ? Math.round(list.reduce((s, x) => s + x.price, 0) / list.length) : 0;
+      document.getElementById("avgStat").textContent = `NT$ ${avg.toLocaleString()}`;
 
-    const prices = filtered.map(i => Number(getField(i, ["price", "Price", "價格", "單價"], 0))).filter(p => !isNaN(p));
-    const avg = prices.length ? Math.round(prices.reduce((a, b) => a + b, 0) / prices.length) : 0;
-    document.getElementById("stat-avg-price").textContent = `NT$ ${avg.toLocaleString()}`;
-
-    // 渲染卡片
-    const grid = document.getElementById("productGrid");
-    grid.innerHTML = filtered.map(item => {
-      const id = getField(item, ["id", "product_id", "ID", "編號", "商品編號"], "");
-      const name = getField(item, ["name", "product_name", "Name", "商品名稱", "品名"], "未命名商品");
-      const cat = getField(item, ["category", "Category", "類別", "分類", "type"], "服飾");
-      const color = getField(item, ["color", "Color", "顏色"], "");
-      const size = getField(item, ["size", "Size", "尺寸"], "");
-      const price = getField(item, ["price", "Price", "價格", "單價"], 0);
-      const stock = getField(item, ["stock", "Stock", "庫存", "數量"], "-");
-      const imgUrl = getField(item, ["image_url", "Image_URL", "img", "圖片網址"], "");
-
-      const metaParts = [];
-      if (id) metaParts.push(`#${id}`);
-      if (color) metaParts.push(`顏色: ${color}`);
-      if (size) metaParts.push(`尺寸: ${size}`);
-
-      return `
-        <div class="product-card">
-          <div class="img-wrapper">
-            <span class="badge">${cat}</span>
-            <img src="${imgUrl}" alt="${name}" loading="lazy"
-                 onerror="this.src='https://placehold.co/400x500?text=No+Image'" />
+      document.getElementById("productGrid").innerHTML = list.map(p => `
+        <div class="card">
+          <div class="img-box">
+            <span class="badge">${p.category}</span>
+            <img src="./${p.img}" alt="${p.name}" onerror="this.outerHTML='<div style=\'padding:24px;text-align:center;color:#64748b\'>找不到 ${p.img}</div>'" />
           </div>
           <div class="card-body">
-            <div>
-              <div class="product-title">${name}</div>
-              <div class="product-meta">${metaParts.join(" ｜ ") || "精選服飾單品"}</div>
-            </div>
-            <div class="card-footer">
-              <span class="price">NT$ ${Number(price).toLocaleString()}</span>
-              <span class="stock">庫存: ${stock}</span>
-            </div>
+            <div class="title">${p.name}</div>
+            <div class="meta">#${p.code} ｜ 顏色: ${p.color} ｜ 尺寸: ${p.size}</div>
+            <div class="price">NT$ ${p.price.toLocaleString()}</div>
           </div>
         </div>
-      `;
-    }).join("");
-  }
+      `).join("");
+    }
 
-  document.getElementById("searchInput").addEventListener("input", renderProducts);
-  init();
-</script>
+    document.getElementById("searchInput").addEventListener("input", render);
+    init();
+  </script>
 </body>
 </html>
