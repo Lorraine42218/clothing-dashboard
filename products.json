@@ -1,0 +1,16 @@
+[
+  {
+    "id":1,
+    "name":"簡約棉質短袖T恤",
+    "category":"上衣",
+    "price":490,
+    "image_url":"product-001.jpg"
+  },
+  {
+    "id":2,
+    "name":"高腰直筒牛仔褲",
+    "category":"褲子",
+    "price":890,
+    "image_url":"product-002.jpg"
+  }
+]
