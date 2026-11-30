@@ -10,7 +10,8 @@
     "stock_qty": 7,
     "listed_date": 1767225600000,
     "category": "裙裝/洋裝",
-    "image_url": "product-001.jpg"
+    "image_url": "product-001.jpg",
+    "name": "碎花洋裝 01款"
   },
   {
     "product_id": "P0002",
@@ -23,7 +24,8 @@
     "stock_qty": 14,
     "listed_date": 1767225600000,
     "category": "裙裝/洋裝",
-    "image_url": "product-002.jpg"
+    "image_url": "product-002.jpg",
+    "name": "蝴蝶結洋裝 02款"
   },
   {
     "product_id": "P0003",
@@ -36,7 +38,8 @@
     "stock_qty": 21,
     "listed_date": 1749945600000,
     "category": "裙裝/洋裝",
-    "image_url": "product-003.jpg"
+    "image_url": "product-003.jpg",
+    "name": "荷葉邊洋裝 03款"
   },
   {
     "product_id": "P0004",
