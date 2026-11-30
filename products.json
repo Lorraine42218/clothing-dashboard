@@ -170,7 +170,7 @@
   },
   {
     "product_id": "P0014",
-    "product_name": "西裝褲 14款",
+    "product_name": "娃娃領短袖上衣 14款",
     "category_id": "2",
     "brand_id": "4",
     "color": "米色",
@@ -178,7 +178,7 @@
     "price": 1380.0,
     "stock_qty": 22,
     "listed_date": 1767225600000,
-    "category": "服飾",
+    "category": "上衣",
     "image_url": "product-014.jpg"
   },
   {
@@ -222,7 +222,7 @@
   },
   {
     "product_id": "P0018",
-    "product_name": "訓練短褲 18款",
+    "product_name": "粉條紋長袖襯衫 18款",
     "category_id": "6",
     "brand_id": "3",
     "color": "黑色",
@@ -230,7 +230,7 @@
     "price": 2260.0,
     "stock_qty": 12,
     "listed_date": 1749945600000,
-    "category": "服飾",
+    "category": "上衣",
     "image_url": "product-018.jpg"
   },
   {
@@ -248,7 +248,7 @@
   },
   {
     "product_id": "P0020",
-    "product_name": "寬褲 20款",
+    "product_name": "荷葉邊紫色上衣 20款",
     "category_id": "2",
     "brand_id": "5",
     "color": "米色",
@@ -256,7 +256,7 @@
     "price": 610.0,
     "stock_qty": 26,
     "listed_date": 1767225600000,
-    "category": "服飾",
+    "category": "上衣",
     "image_url": "product-020.jpg"
   },
   {
